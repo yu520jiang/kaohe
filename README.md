@@ -52,7 +52,7 @@ mkdir -p input
 | 第 2 个 | 输出目录；不存在时自动创建，已存在时覆盖同名结果 |
 
 ## 4. 处理流程
-| 实现位置 | 说明 |
+|要求| 实现位置 | 说明 |
 | --- | --- | --- |
 | 1. `VideoCapture` 按时间顺序读取全部帧 | `app/video_annotator.cpp` | `while (capture.read(frame))` 顺序读取，不跳帧；统计实际读取帧数 |
 | 2. `cvtColor` BGR → HSV | `algorithm/color_segmenter.cpp` | 每帧只转换一次，红蓝共用 |
